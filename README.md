@@ -1,67 +1,95 @@
-# 📊 Sales Dashboard – Excel Data Analytics Project
+# 📊 Interactive Sales Dashboard | Excel Data Analytics Project
 
-An interactive Sales Dashboard built using Excel-compatible spreadsheet tools to analyze sales performance, profitability, customer behavior, and regional sales trends.
+An interactive Excel Sales Dashboard designed to analyze sales performance, profitability, customer contributions, and regional business trends.
 
-This project transforms raw sales data into meaningful visual insights through interactive charts, category filters, and year-wise slicers.
+This project transforms sales data into meaningful visual insights using charts, interactive slicers, and dashboard visualizations.
 
-## 📌 Project Overview
-
-The Sales Dashboard provides a comprehensive overview of business performance across different product categories, states, customers, and months.
-
-The dashboard helps users explore sales trends, identify profitable categories, and understand customer contributions through interactive visualizations.
-
-## 🎯 Project Objectives
-
-- Analyze sales performance across different product categories.
-- Track profit trends over multiple years.
-- Compare sales performance across different states.
-- Understand customer distribution and count.
-- Identify the top 5 customers contributing to profit.
-- Analyze monthly sales trends.
-- Provide interactive filtering for better data exploration.
+---
 
 ## 🖥️ Dashboard Preview
 
-### Main Sales Dashboard
+### Main Dashboard
 
-![Sales Dashboard Overview](Screenshot%20(110).png)
+![Main Sales Dashboard](./Screenshot%20%28110%29.png)
 
-### Additional Dashboard Screenshots
+### Dashboard Screenshots
 
-**Screenshot 2**
+**Screenshot 2 – Dashboard View**
 
-![Sales Dashboard Screenshot 2](Screenshot%20(111).png)
+![Dashboard Screenshot 2](./Screenshot%20%28111%29.png)
 
-**Screenshot 3**
+**Screenshot 3 – Dashboard View**
 
-![Sales Dashboard Screenshot 3](Screenshot%20(112).png)
+![Dashboard Screenshot 3](./Screenshot%20%28112%29.png)
 
-**Screenshot 4**
+**Screenshot 4 – Dashboard View**
 
-![Sales Dashboard Screenshot 4](Screenshot%20(113).png)
+![Dashboard Screenshot 4](./Screenshot%20%28113%29.png)
+
+---
+
+## 🎯 Project Objectives
+
+- Analyze overall sales performance.
+- Understand category-wise sales distribution.
+- Track profit trends over time.
+- Compare sales across different states.
+- Analyze customer contributions.
+- Identify the top 5 customers by profit.
+- Monitor monthly sales performance.
+- Explore data using interactive filters.
 
 ## 📈 Key Dashboard Features
 
-| Feature | Description |
+| Dashboard Component | Purpose |
 |---|---|
-| Sales by Category | Compares sales across product categories |
-| Profit Over Time | Tracks profit trends for different years |
-| Sales by State | Visualizes state-wise sales performance |
-| Customer Count | Displays customer count by year |
-| Top 5 Customers | Highlights the top 5 customers by profit |
-| Monthly Sales | Shows monthly sales performance |
-| Interactive Slicers | Filters dashboard by category and year |
+| Sales by Category | Compare sales across product categories |
+| Profit Over Time | Analyze profitability trends |
+| Sales by State | Understand regional sales performance |
+| Customer Count | Monitor customer distribution |
+| Top 5 Customers | Identify valuable customers by profit |
+| Monthly Sales | Analyze monthly sales trends |
+| Interactive Slicers | Filter data by category and year |
 
-## 🛠️ Tools & Skills Used
+## 🛠️ Tools & Technologies
 
-- **Spreadsheet Tool:** WPS Office / Excel-compatible workbook
-- **Data Analysis:** Sales and profitability analysis
-- **Data Visualization:** Charts and graphs
-- **Dashboard Design:** Interactive dashboard layout
-- **Data Filtering:** Category and year slicers
-- **Business Intelligence:** Customer and regional performance analysis
+- Microsoft Excel / Spreadsheet Tools
+- Data Analysis
+- Data Visualization
+- Interactive Dashboards
+- Charts and Graphs
+- Slicers and Data Filtering
+- Business Intelligence
 
-## 📂 Repository Structure
+## 📂 Dataset Information
+
+- **Dataset:** `sales_dashboard_sample_250_rows.xlsx`
+- **Format:** Excel Workbook (.xlsx)
+- **Records:** Sample dataset of 250 rows (as indicated by the filename)
+- **Purpose:** Sales performance and profitability analysis.
+
+## 🔍 Business Questions Explored
+
+1. Which product categories generate the most sales?
+2. How does profit change over time?
+3. Which states contribute to sales?
+4. How many customers are represented in the analysis?
+5. Who are the top 5 customers based on profit?
+6. How do sales fluctuate across different months?
+7. How can interactive filters help explore business performance?
+
+## 💡 Skills Demonstrated
+
+- Data Analysis
+- Dashboard Development
+- Data Visualization
+- Sales Performance Analysis
+- Customer Analysis
+- Profitability Analysis
+- Business Reporting
+- Data Storytelling
+
+## 📁 Repository Structure
 
 ```text
 sales-dashboard-excel/
@@ -76,49 +104,25 @@ sales-dashboard-excel/
 └── README.md
 ```
 
-## 🔍 Key Business Insights
+## 📊 Project Outcome
 
-This dashboard enables business users to:
+Developed an interactive sales dashboard that presents business performance through visualizations and dynamic filters.
 
-- Identify product categories generating higher sales.
-- Compare yearly profitability trends.
-- Understand geographical sales distribution.
-- Recognize high-value customers.
-- Identify monthly sales fluctuations.
-- Explore business performance using interactive filters.
-
-## 📁 Dataset Information
-
-- **Dataset File:** `sales_dashboard_sample_250_rows.xlsx`
-- **Dataset Type:** Sample Sales Dataset
-- **Time Period:** 2024–2025
-- **Categories:** Furniture, Office Supplies, Technology
-- **Analysis Areas:** Sales, Profit, Customers, Products, States, and Months.
-
-## 💡 Learning Outcomes
-
-Through this project, I strengthened my practical understanding of:
-
-- Data organization and analysis.
-- Building interactive dashboards.
-- Creating meaningful data visualizations.
-- Analyzing sales and profitability trends.
-- Presenting business insights through visual storytelling.
+The dashboard makes it easier to explore sales trends, understand profitability, compare regional performance, and identify valuable customers.
 
 ## 👨‍💻 About Me
 
 **Mohit Sati**
 
-Aspiring Data Analyst | Excel | SQL | Power BI | Python
+MIS & Data Analytics | Excel | SQL | Power BI | Python
 
-I am continuously developing my data analytics skills through practical projects focused on data analysis, visualization, and business intelligence.
+I am continuously improving my analytical and technical skills through hands-on projects and practical data analysis.
 
-🔗 **GitHub:** [MohitSati7](https://github.com/MohitSati7)
-
-🔗 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mohit-sati-394741440/)
+- **GitHub:** [MohitSati7](https://github.com/MohitSati7)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mohit-sati-394741440/)
 
 ---
 
-⭐ If you find this project useful, feel free to star this repository!
+⭐ If you find this project useful, consider giving this repository a star!
 
-*Thank you for visiting my project.*
+**Thank you for visiting my project!**
